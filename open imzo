@@ -1,0 +1,12 @@
+import hashlib
+
+# Keritiladigan matn
+matn = input("Matn kiriting: ")
+
+# SHA-256 imzo yaratish
+imzo = hashlib.sha256(matn.encode()).hexdigest()
+
+# Natijani chiqarish
+print("\n--- Natija ---")
+print("Kiritilgan matn:", matn)
+print("SHA-256 imzo:", imzo)
