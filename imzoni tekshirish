@@ -1,0 +1,13 @@
+import hashlib
+
+# Tekshirilishi kerak bo'lgan imzo
+kiritilgan_imzo = input("Imzoni kiriting: ")
+
+# Matndan SHA-256 imzo yaratish
+imzo = hashlib.sha256(matn.encode()).hexdigest()
+
+# Solishtirish
+if imzo.lower() == kiritilgan_imzo.lower():
+    print("\n✅ Imzo to‘g‘ri!")
+else:
+    print("\n❌ Imzo noto‘g‘ri!")
